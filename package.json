@@ -8,7 +8,9 @@
     "start": "next start"
   },
   "dependencies": {
+    "colyseus.js": "^0.16.22",
     "next": "16.0.3",
+    "phaser": "^3.90.0",
     "react": "19.2.0",
     "react-dom": "19.2.0"
   },
